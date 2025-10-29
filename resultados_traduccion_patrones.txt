@@ -1,0 +1,17 @@
+=== RESULTADOS DE TRADUCCIÓN Y PATRONES ===
+
+Secuencia DNA:
+ATGGCCATTGTAATGGGCCGCTGAAAGGGTGCCCGATAG
+
+Proteína traducida:
+MAIVMGR*KGAR*
+
+Motivos encontrados:
+-----------------------------
+Motivo     | Posición  
+-----------------------------
+ATG        | 0         
+GCGG       | No encontrado
+GCGG       | -1        
+CCC        | 31        
+-----------------------------
